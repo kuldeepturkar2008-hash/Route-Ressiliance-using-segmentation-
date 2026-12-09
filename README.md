@@ -122,13 +122,6 @@ Alternatively, open `notebooks/ultimate_model.ipynb` directly on Kaggle (GPU T4)
 
 ---
 
-## Team COSMIC PIRATES (IIT Kanpur)
-
-- **Samdarsh Maurya** — Team Leader
-- **Gavva Sree Neha Reddy** — Team Member
-- **Kuldeep Turkar** — Team Member
-- **Rajit Dhakad** — Team Member
-
 ## License
 
 Released under the [MIT License](LICENSE).
