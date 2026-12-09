@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "route-resilience"
+version = "1.0.0"
+description = "ISRO BAH PS-4: Occlusion-Robust Road Extraction & Graph-Theoretic Criticality Analysis for Urban Mobility"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+authors = [
+    { name = "Samdarsh Maurya" },
+    { name = "Gavva Sree Neha Reddy" },
+    { name = "Kuldeep Turkar" },
+    { name = "Rajit Dhakad" },
+]
+dependencies = [
+    "torch>=2.0.0",
+    "numpy>=1.24.0",
+    "opencv-python>=4.8.0",
+    "scipy>=1.10.0",
+    "scikit-image>=0.21.0",
+    "networkx>=3.1",
+    "matplotlib>=3.7.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
